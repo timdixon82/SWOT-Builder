@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.4](https://github.com/timdixon82/SWOT-Builder/compare/v1.1.3...v1.1.4) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** move stylelint and stylelint-config-standard to 18.1.0 and 41.1.0 together ([a745c25](https://github.com/timdixon82/SWOT-Builder/commit/a745c259ddbde0c3921ef1e7c347a70d2f26525e))
+* **deps:** override minimatch to ^11.0.1 to clear Dependabot alert 118 ([#77](https://github.com/timdixon82/SWOT-Builder/issues/77)) ([bac9871](https://github.com/timdixon82/SWOT-Builder/commit/bac9871a47713b0f8cd2e5102ef54da50023e9f5))
+* **deps:** stylelint 18.1.0 with stylelint-config-standard 41.1.0 ([1472dbc](https://github.com/timdixon82/SWOT-Builder/commit/1472dbc8f23c324ff214281f4483ed519530fba7))
+
 ## [1.1.3](https://github.com/timdixon82/SWOT-Builder/compare/v1.1.2...v1.1.3) (2026-11-02)
 
 
